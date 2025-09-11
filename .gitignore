@@ -120,7 +120,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -161,3 +160,5 @@ cython_debug/
 
 # Directory used by Appwrite CLI for local development
 .appwrite
+config.bat
+node_modules
